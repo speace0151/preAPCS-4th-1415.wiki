@@ -1,1 +1,3 @@
-We can use computers to our advantage when creating art by having them carrying out the instructions that we put out for them.
+Hazing is when a group of people pick on the new people by harassing and humiliating a person to join a group. Hazing is bad because it is a form of bullying.
+Bullying can happen in CS but not hazing because CS is not a sport or club. This can happen at any time the teacher isn't looking. Bullying happens because people pick on one another.
+The Dunning Kruger effect has a negative effect on CS because it can happen to anyone.
