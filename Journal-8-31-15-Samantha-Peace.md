@@ -1,0 +1,1 @@
+We can use computers to our advantage when creating art by having them carrying out the instructions that we put out for them.
