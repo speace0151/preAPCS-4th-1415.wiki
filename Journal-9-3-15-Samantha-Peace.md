@@ -1,0 +1,3 @@
+based on what we learned yesterday what are the expectations regarding problem solving and programming for this class?
+
+Based on yesterday,the expectations regarding problem solving and programming for this class are to understand the problem, Ask others how they might see the problem in their prospective, and try to solve the problem.If this doesn't work read the error messages and figure out what went wrong. Use your problem solving skills for programming the computer. 
